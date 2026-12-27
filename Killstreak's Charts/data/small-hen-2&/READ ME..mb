@@ -1,0 +1,3 @@
+so uh the json is too big to fit here sooo...
+chart below
+https://pmocreallybigfnfchartsthaticantfitongithub.straw.page
